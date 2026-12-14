@@ -19,7 +19,7 @@ Responsive design that works on desktop and mobile
 Clone the repository:
 bash
 git clone https://github.com/atifshariff-lab/locate-item.git
-cd <your-repo>
+cd locate-item:
 Open index.html in your browser.
 
 That's it. For voice search, see the note on microphone access below.
